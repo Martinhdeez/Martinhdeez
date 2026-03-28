@@ -18,14 +18,20 @@ Fullstack developer with a backend focus. I work with **Python** and **FastAPI**
 ### [Zenith](https://github.com/Martinhdeez/zenith)
 Modern fullstack platform built with **FastAPI**, **PostgreSQL** (pgvector), **React + Vite**, and **Docker**. Features AI integration, OAuth authentication, and database migrations with Alembic.
 
+<img src="https://i.postimg.cc/mkYRPhjn/landing-page.png" width="600" />
+
 ### [Plane Assistant](https://github.com/Martinhdeez/plane_assistant)
 Aeronautical assistant application with a **Python** backend, **JavaScript/Vite** frontend, interactive **3D viewer**, and full **Docker** deployment pipeline.
+
+<img src="https://raw.githubusercontent.com/Martinhdeez/plane_assistant/main/assets/project_photos/1.png" width="600" />
 
 ### [SolutionHub](https://github.com/DiegoRS05/SolutionHub)
 Collaborative platform for sharing technical solutions. Features real-time chat, intelligent search, GitHub integration, and user skill profiles. Built with **PHP**, **MySQL**, and vanilla JS. *Main developer.*
 
 ### [Debian Post-Install](https://github.com/Martinhdeez/debian-post-install)
 Post-install automation for Debian 13 (Trixie): battery optimizer that cuts power consumption from 21W to 8W + GNOME desktop customization with 16 modules.
+
+<img src="https://raw.githubusercontent.com/Martinhdeez/debian-post-install/main/screenshots/Desktop.png" width="600" />
 
 ## GitHub Stats
 
