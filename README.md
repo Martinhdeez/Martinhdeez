@@ -38,10 +38,3 @@ Personal finance management app with AI-powered insights. Built with **React**, 
 Post-install automation for Debian 13 (Trixie): battery optimizer that cuts power consumption from 21W to 8W + GNOME desktop customization with 16 modules.
 
 <img src="https://raw.githubusercontent.com/Martinhdeez/debian-post-install/main/screenshots/Desktop.png" width="600" />
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Martinhdeez&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Martinhdeez&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
