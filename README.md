@@ -1,6 +1,6 @@
 # Hi, I'm Martín Hernández González
 
-Backend developer specializing in **Python** and **React** on the frontend. I build fullstack applications with clean APIs, modern frontends, and containerized deployments.
+Fullstack developer with a backend focus. I work with **Python** and **FastAPI** on the server side and **React** on the frontend, building complete applications with containerized deployments.
 
 ## Tech Stack
 
