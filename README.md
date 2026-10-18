@@ -1,18 +1,6 @@
 # Hi, I'm Martín Hernández González
 
-Fullstack developer with a backend focus. I work with **Python** and **FastAPI** on the server side and **React** on the frontend, building complete applications with containerized deployments.
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+**5x hackathon winner** and fullstack engineer focused on AI agent systems and architecture. I'm very ambitious: getting far isn't enough for me, I want to get there fast, and I put in whatever work it takes. Stacks change; I pick the tools that fit the problem and go down to low level when it needs it.
 
 ## Featured Projects
 
